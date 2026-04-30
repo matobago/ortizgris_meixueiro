@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rafael Ortizgris Meixueiro | The Living Archive</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#b9f6cc",
+                    "surface": "#e9ffec",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#a35900",
+                    "tertiary-fixed": "#ffdcc2",
+                    "inverse-on-surface": "#c1ffd4",
+                    "secondary-container": "#5ef6e6",
+                    "outline": "#8d7167",
+                    "inverse-primary": "#ffb59b",
+                    "on-primary-container": "#ffe9e3",
+                    "surface-variant": "#b4f0c7",
+                    "primary": "#973100",
+                    "tertiary-fixed-dim": "#ffb77c",
+                    "surface-bright": "#e9ffec",
+                    "on-tertiary-fixed": "#2e1500",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#b4f0c7",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#ffebdd",
+                    "on-surface-variant": "#594139",
+                    "surface-container": "#bffcd2",
+                    "inverse-surface": "#00391f",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#804400",
+                    "primary-container": "#c04000",
+                    "on-primary-fixed": "#380d00",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#abe8bf",
+                    "on-primary-fixed-variant": "#812800",
+                    "primary-fixed-dim": "#ffb59b",
+                    "outline-variant": "#e1bfb4",
+                    "on-secondary-fixed": "#00201d",
+                    "secondary-fixed": "#61f9e9",
+                    "on-secondary-fixed-variant": "#005049",
+                    "surface-tint": "#a93700",
+                    "surface-container-low": "#cfffdc",
+                    "secondary": "#006a62",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffdbcf",
+                    "on-background": "#002110",
+                    "secondary-fixed-dim": "#3adccc",
+                    "on-surface": "#002110",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#006f66",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#e9ffec",
+                    "on-tertiary-fixed-variant": "#6d3900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "display": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .greca-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h20v20H10V10h10v10H0V0zm20 20h20v20H30V30h10v10H20V20z' fill='%238d7167' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        .editorial-shadow {
+            box-shadow: 0 24px 48px -12px rgba(0, 33, 16, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="bg-[#e9ffec] dark:bg-stone-950/90 backdrop-blur-md docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<h1 class="font-noto-serif text-2xl font-bold text-[#C04000] dark:text-[#C04000]">Rafael Ortizgris Meixueiro</h1>
+<nav class="hidden md:flex items-center gap-8 font-manrope uppercase tracking-widest text-xs">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#006a62] transition-colors duration-300" href="#about">About</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#006a62] transition-colors duration-300" href="#murals">Murals</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#006a62] transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#006a62] transition-colors duration-300" href="#private-commission">Collection</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#006a62] transition-colors duration-300" href="mailto:matobago.ortizgris@gmail.com">Contact</a>
+</nav>
+<button class="md:hidden text-[#C04000]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="bg-[#d8edd9] dark:bg-stone-900 h-[1px] w-full"></div>
+</header>
+<main class="greca-pattern">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A sweeping, dramatic view of a monumental Mexican mural by Rafael Ortizgris Meixueiro, featuring powerful human figures and geometric pre-Hispanic symbols. The composition uses a rich palette of terracotta reds and deep ochre against a textured stone wall. Natural, warm sunlight streams from the side, highlighting the intricate brushwork and the architectural scale of the piece within a grand university hall." src="photos/splash.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 pt-32 pb-16">
+<div class="max-w-3xl">
+<h2 class="font-display text-6xl md:text-8xl lg:text-9xl text-primary leading-none mb-6 tracking-tighter">
+                        A Moment <br/>Before Death
+                    </h2>
+<p class="font-display italic text-2xl md:text-3xl text-on-surface-variant max-w-xl mb-8 leading-relaxed">
+                        Death not as the end of everything, but as the eruption of the biogenesis of a new race.
+                    </p>
+<div class="flex gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold tracking-wide hover:opacity-90 transition-opacity" href="#murals">Explore Murals</a>
+<a class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-bold tracking-wide hover:opacity-90 transition-opacity" href="#gallery">View Gallery</a>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-[4/5] overflow-hidden rounded-lg editorial-shadow">
+<img class="w-full h-full object-cover object-center" data-alt="A sophisticated black and white portrait of an elderly Mexican artist with deep-set eyes and weathered hands, capturing a lifetime of creative labor. The lighting is soft and directional, emphasizing the texture of his skin and the linen shirt he wears. The background is a blurred studio space filled with clay models and sculptor tools, creating an atmosphere of quiet intellectualism and artistic mastery." src="photos/OrtizgrisMeixueiro_portrait.png" style="object-position: 50% 28%;"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-tertiary-container text-on-tertiary-container p-8 rounded-lg max-w-xs hidden lg:block">
+<p class="font-display italic text-lg italic">"Equality is only fair among equals"</p>
+</div>
+</div>
+<div class="space-y-8">
+<div class="space-y-4">
+<span class="font-label uppercase tracking-[0.3em] text-secondary text-sm font-bold">THE HERITAGE</span>
+<h3 class="font-display text-4xl md:text-5xl text-on-surface">Roots of Oaxaca</h3>
+</div>
+<p class="text-lg leading-relaxed text-on-surface-variant">
+                        Rafael Ortizgris Meixueiro was born in 1948 in the city of Oaxaca. He completed his professional studies at the National School of Painting and Sculpture "La Esmeralda," under the Ministry of Public Education, in Mexico City. He specialized in muralism under the guidance of his master Benito Messeguer at the National School of Plastic Arts of the UNAM.
+                    </p>
+<p class="text-lg leading-relaxed text-on-surface-variant">
+                        His artistic work covers several exterior and interior walls of the Scientific Documentation Unit building. The artist divides it into various titled sections, among which the following stand out: Justice is Only Given Among Equals, The Dance of the Peritanático, The Transplants, Projection of the New Genes DNA, Creation of Vital Organs - Apology of the New Scientific Discoveries, Biomedical Space Technology at the Service of Health, Science and the New Manifestations of Life, and The March of the Dispossessed.
+                    </p>
+</div>
+</div>
+</section>
+<!-- UNAM Murals Section -->
+<section class="py-24 bg-surface-container-low" id="murals">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h3 class="font-display text-4xl md:text-6xl text-primary mb-4">The Institutional Legacy</h3>
+<p class="font-body text-on-surface-variant">Commissioned by the Universidad Nacional Autónoma de México (UNAM), Rafael Ortizgris Meixueiro's murals at the Unidad de Documentación Científica (UDC) of FES Iztacala stand as permanent testaments to science, social justice, and Oaxacan heritage.</p>
+</div>
+<div class="h-[1px] flex-grow bg-outline-variant/30 hidden md:block mb-6 mx-8"></div>
+<a class="flex items-center gap-2 text-secondary font-bold uppercase tracking-widest text-xs hover:opacity-80 transition-opacity" href="https://www.iztacala.unam.mx/fesi_localizacion.php" rel="noopener noreferrer" target="_blank">
+<span>FES Iztacala • UNAM</span>
+<span class="material-symbols-outlined">arrow_outward</span>
+</a>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<div class="group space-y-6">
+<div class="aspect-video overflow-hidden rounded-lg bg-surface-container-highest">
+<img alt="Mural 'Equality is only fair among equals' by Rafael Ortizgris Meixueiro at FES Iztacala UNAM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 cursor-pointer js-mural-trigger" src="photos/photo1.jpg"/>
+</div>
+<div class="space-y-3">
+<h4 class="font-display text-2xl">Equality is only fair among equals</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">The iconic mural that crowns the exterior of the UDC, proclaiming social justice and equality.</p>
+</div>
+</div>
+<div class="group space-y-6 md:mt-12">
+<div class="aspect-video overflow-hidden rounded-lg bg-surface-container-highest">
+<img alt="Mural 'Creation of Vital Organs' by Rafael Ortizgris Meixueiro at FES Iztacala UNAM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 cursor-pointer js-mural-trigger" src="photos/photo2.jpg"/>
+</div>
+<div class="space-y-3">
+<h4 class="font-display text-2xl">Creation of Vital Organs</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">Apology of the new scientific discoveries - a celebration of biomedical advances and the creation of vital organs.</p>
+</div>
+</div>
+<div class="group space-y-6 md:mt-24">
+<div class="aspect-video overflow-hidden rounded-lg bg-surface-container-highest">
+<img alt="tzompantli" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 cursor-pointer js-mural-trigger" src="photos/photo3.jpg"/>
+</div>
+<div class="space-y-3">
+<h4 class="font-display text-2xl">The Duality Life-Death</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">A visual meditation on life and death as inseparable forces in human experience, science, and culture.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-24 bg-surface" id="gallery">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16 space-y-4">
+<span class="font-label uppercase tracking-[0.4em] text-secondary text-sm">The Curated Works</span>
+<h3 class="font-display text-5xl md:text-7xl">Complete Archive</h3>
+<p class="font-body text-on-surface-variant max-w-2xl mx-auto">Work and captions from the Instagram archive.</p>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8" id="instagram-archive-grid"></div>
+</div>
+</section>
+<!-- Private Commission Section -->
+<section class="scroll-mt-28 py-24 bg-surface-container" id="private-commission">
+<div class="max-w-7xl mx-auto px-6">
+<div class="space-y-4 mb-12">
+<div class="flex items-center gap-4">
+<div class="bg-primary h-12 w-1"></div>
+<h3 class="font-display text-4xl">Private Commission Collection</h3>
+</div>
+<p class="font-label text-xs tracking-[0.25em] text-secondary uppercase">Raramuri</p>
+<div class="space-y-4 max-w-3xl text-on-surface-variant leading-relaxed">
+<p class="font-display text-xl md:text-2xl text-on-surface">Commissioned Portrait of a Life</p>
+<p>In this triptych — painting, sculpture, and preparatory sketch — Rafael Ortizgris Meixueiro captures the life of Marcos Barraza Urquidi through the figure of a Rarámuri runner.</p>
+<p>The central character stands skinless, exposed to the elements, symbolizing the vulnerability of his people to external environmental threats. Born from the explosive light of the Big Bang, female forms emerge as creators of life, their bodies tracing the evolution of existence.</p>
+<p>Digital figures type upon the surface of the world, generating new realities in symbiotic harmony. Throughout the composition appear fragments of Barraza Urquidi’s own journey: a split antenna evoking his years in satellite communications, a computer recalling his work in software development, and circuit boards woven into the visual fabric of his story.</p>
+<p>A Rarámuri wooden ball and stick honor the ancestral game of rarajipari, grounding the cosmic narrative in the enduring rhythm of indigenous endurance.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<article class="bg-surface p-1 rounded-lg editorial-shadow">
+<div class="mb-4 aspect-[4/5] w-full overflow-hidden rounded bg-surface-container-highest flex items-center justify-center">
+<img alt="Raramuri painting" class="max-h-full max-w-full w-full h-full object-contain cursor-pointer js-raramuri-trigger" data-pattern-prefix="image_" src="photos/raramuri/image_1.jpeg"/>
+</div>
+<div class="px-4 pb-6 text-center">
+<p class="font-label text-xs tracking-widest text-secondary mb-2">Private Collection • Commission</p>
+<h6 class="font-display text-lg">Raramuri - Painting (6 x 6 ft)</h6>
+</div>
+</article>
+<article class="bg-surface p-1 rounded-lg editorial-shadow">
+<div class="mb-4 aspect-[4/5] w-full overflow-hidden rounded bg-surface-container-highest flex items-center justify-center">
+<img alt="Raramuri sketch" class="max-h-full max-w-full w-full h-full object-contain cursor-pointer js-raramuri-trigger" data-pattern-prefix="sketch_" src="photos/raramuri/sketch_1.jpeg"/>
+</div>
+<div class="px-4 pb-6 text-center">
+<p class="font-label text-xs tracking-widest text-secondary mb-2">Private Collection • Commission</p>
+<h6 class="font-display text-lg">Raramuri - Sketch</h6>
+</div>
+</article>
+<article class="bg-surface p-1 rounded-lg editorial-shadow">
+<div class="mb-4 aspect-[4/5] w-full overflow-hidden rounded bg-surface-container-highest flex items-center justify-center">
+<img alt="Raramuri sculpture" class="max-h-full max-w-full w-full h-full object-contain cursor-pointer js-raramuri-trigger" data-pattern-prefix="sculpture_" src="photos/raramuri/sculpture_1.jpeg"/>
+</div>
+<div class="px-4 pb-6 text-center">
+<p class="font-label text-xs tracking-widest text-secondary mb-2">Private Collection • Commission</p>
+<h6 class="font-display text-lg">Raramuri - Sculpture</h6>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Bio Section -->
+<section class="py-24 bg-surface-container-lowest" id="bio">
+<div class="max-w-4xl mx-auto px-6">
+<div class="text-center mb-16">
+<h3 class="font-display text-5xl text-on-surface mb-4">A Lifetime of Vision</h3>
+<div class="w-24 h-1 bg-tertiary mx-auto"></div>
+</div>
+<div class="space-y-12 font-body text-lg text-on-surface-variant leading-relaxed">
+<p>
+                        Rafael Ortizgris Meixueiro's career spanned over six decades of intense creative exploration. Educated at the prestigious San Carlos Academy, he quickly moved beyond traditional academicism to embrace the muralist movement's social power while infusing it with a unique, geometric structuralism inspired by the ruins of Monte Albán.
+                    </p>
+<blockquote class="border-l-4 border-secondary pl-8 py-4 italic font-display text-2xl text-on-surface">
+                        "I do not paint the past. I paint the vibration that the past leaves in the air we breathe today."
+                    </blockquote>
+<p>
+                        His tenure at UNAM was not just as an artist but as a visionary who saw the campus as a living canvas for national identity. His late works focused increasingly on the relationship between mathematics and nature, resulting in some of the most sophisticated sculptures of the 20th-century Mexican school.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 p-4" id="gallery-modal">
+<button aria-label="Close gallery" class="absolute top-4 right-4 text-white text-4xl leading-none" id="gallery-close" type="button">×</button>
+<button aria-label="Previous image" class="absolute left-4 md:left-8 text-white text-5xl leading-none px-2" id="gallery-prev" type="button">‹</button>
+<img alt="Rafael Ortizgris Meixueiro" class="max-h-[90vh] max-w-[90vw] object-contain rounded-lg" id="gallery-image" src=""/>
+<button aria-label="Next image" class="absolute right-4 md:right-8 text-white text-5xl leading-none px-2" id="gallery-next" type="button">›</button>
+<p class="absolute bottom-4 text-white/80 text-sm tracking-wide" id="gallery-counter"></p>
+</div>
+<!-- Footer -->
+<footer class="bg-[#d8edd9] dark:bg-stone-900 full-width py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-8 max-w-7xl mx-auto border-t border-[#006a62]/10 pt-12 items-center">
+<div>
+<a class="font-manrope text-sm uppercase tracking-[0.2em] text-stone-800 dark:text-stone-200 font-bold hover:text-[#C04000] transition-colors" href="mailto:matobago.ortizgris@gmail.com">Contact</a>
+</div>
+<div class="flex md:justify-end">
+<a class="inline-flex items-center gap-3 font-manrope text-sm uppercase tracking-[0.2em] text-stone-600 dark:text-stone-400 hover:text-[#C04000] transition-colors" href="https://www.instagram.com/ortizgrisartista/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="h-6 w-6 shrink-0" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+<span>Instagram</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+  (() => {
+    const modal = document.getElementById("gallery-modal");
+    const image = document.getElementById("gallery-image");
+    const counter = document.getElementById("gallery-counter");
+    const closeButton = document.getElementById("gallery-close");
+    const prevButton = document.getElementById("gallery-prev");
+    const nextButton = document.getElementById("gallery-next");
+    const muralImages = Array.from(document.querySelectorAll(".js-mural-trigger"));
+    const raramuriImages = Array.from(document.querySelectorAll(".js-raramuri-trigger"));
+    let galleryImages = [];
+    let activeIndex = 0;
+    let raramuriByPrefix = null;
+    const raramuriAlt = "Raramuri private commission";
+    const raramuriPrefixes = ["image_", "sketch_", "sculpture_"];
+
+    const normalizePath = (path) => {
+      if (!path) return "";
+      if (path.startsWith("http://") || path.startsWith("https://") || path.startsWith("/")) return path;
+      return path.startsWith("photos/UNAM_Gallery/") ? path : `photos/UNAM_Gallery/${path}`;
+    };
+
+    const galleryPortrait = {
+      src: normalizePath("RafaelOrtizGrisMeixueiro.png"),
+      alt: "Rafael Ortizgris Meixueiro",
+    };
+    const defaultGalleryAlt = "UNAM Gallery image";
+
+    const uniqueGalleryRest = (paths) => {
+      const seen = new Set([galleryPortrait.src.toLowerCase()]);
+      const out = [];
+      for (const p of paths) {
+        const normalized = normalizePath(p);
+        if (!normalized || seen.has(normalized.toLowerCase())) continue;
+        seen.add(normalized.toLowerCase());
+        out.push({ src: normalized, alt: defaultGalleryAlt });
+      }
+      return out;
+    };
+
+    const buildGalleryList = (paths) => [galleryPortrait, ...uniqueGalleryRest(paths)];
+
+    const setImage = () => {
+      const entry = galleryImages[activeIndex];
+      image.src = entry?.src || "";
+      image.alt = entry?.alt || defaultGalleryAlt;
+      counter.textContent = galleryImages.length ? `${activeIndex + 1} / ${galleryImages.length}` : "";
+    };
+
+    const openModal = (index) => {
+      activeIndex = index >= 0 ? index : 0;
+      setImage();
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    };
+
+    const closeModal = () => {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "";
+    };
+
+    const nextImage = () => {
+      if (!galleryImages.length) return;
+      activeIndex = (activeIndex + 1) % galleryImages.length;
+      setImage();
+    };
+
+    const prevImage = () => {
+      if (!galleryImages.length) return;
+      activeIndex = (activeIndex - 1 + galleryImages.length) % galleryImages.length;
+      setImage();
+    };
+
+    const loadMuralGalleryImages = async () => {
+      const fallback = muralImages.map((img) => img.getAttribute("src")).filter(Boolean);
+      const fallbackEntries = fallback
+        .filter((src) => src.toLowerCase() !== galleryPortrait.src.toLowerCase())
+        .map((src) => ({ src, alt: defaultGalleryAlt }));
+      try {
+        const response = await fetch("photos/UNAM_Gallery/");
+        if (!response.ok) throw new Error("Directory listing not available");
+        const html = await response.text();
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+        const hrefs = Array.from(doc.querySelectorAll("a"))
+          .map((a) => a.getAttribute("href") || "")
+          .filter((href) => /\.(png|jpe?g|webp|gif)$/i.test(href));
+        const files = hrefs.map(normalizePath);
+        galleryImages = files.length ? buildGalleryList(files) : [galleryPortrait, ...fallbackEntries];
+      } catch {
+        galleryImages = [galleryPortrait, ...fallbackEntries];
+      }
+    };
+
+    const basenameFromHref = (href) => {
+      const raw = decodeURIComponent((href || "").trim().split("#")[0].split("?")[0]);
+      const parts = raw.split("/").filter(Boolean);
+      return parts[parts.length - 1] || "";
+    };
+
+    const extractRaramuriNumber = (name, prefix) => {
+      const esc = prefix.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const match = name.match(new RegExp(`^${esc}(\\d+)\\.jpe?g$`, "i"));
+      return match ? Number(match[1]) : Number.POSITIVE_INFINITY;
+    };
+
+    const raramuriEntriesFromNames = (names) =>
+      names.map((name) => ({ src: `photos/raramuri/${name}`, alt: raramuriAlt }));
+
+    const scanRaramuriDirectory = async () => {
+      const response = await fetch("photos/raramuri/");
+      if (!response.ok) throw new Error("Directory listing not available");
+      const html = await response.text();
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(html, "text/html");
+      const basenames = Array.from(doc.querySelectorAll("a"))
+        .map((a) => basenameFromHref(a.getAttribute("href") || ""))
+        .filter((name) => /\.jpe?g$/i.test(name));
+      const map = new Map();
+      for (const prefix of raramuriPrefixes) {
+        const names = basenames
+          .filter((name) => name.toLowerCase().startsWith(prefix.toLowerCase()))
+          .sort((a, b) => extractRaramuriNumber(a, prefix) - extractRaramuriNumber(b, prefix));
+        map.set(prefix, raramuriEntriesFromNames(names));
+      }
+      return map;
+    };
+
+    const fetchRaramuriManifestData = async () => {
+      try {
+        const response = await fetch("photos/raramuri/manifest.json");
+        if (!response.ok) return null;
+        return await response.json();
+      } catch {
+        return null;
+      }
+    };
+
+    const mergeRaramuriNamesForPrefix = (manifestNames, dirEntries, prefix) => {
+      const seen = new Set();
+      const names = [];
+      const pushName = (raw) => {
+        const n = String(raw || "")
+          .trim()
+          .split("/")
+          .pop();
+        if (!n || !/^[^/\\]+\.jpe?g$/i.test(n)) return;
+        const key = n.toLowerCase();
+        if (seen.has(key)) return;
+        seen.add(key);
+        names.push(n);
+      };
+      for (const m of manifestNames || []) pushName(m);
+      for (const e of dirEntries || []) pushName(e.src);
+      names.sort((a, b) => extractRaramuriNumber(a, prefix) - extractRaramuriNumber(b, prefix));
+      return names;
+    };
+
+    const gallerySrcKey = (src) => {
+      if (!src) return "";
+      try {
+        const u = new URL(src, window.location.href);
+        return decodeURIComponent(u.pathname).toLowerCase();
+      } catch {
+        return src.split("?")[0].toLowerCase();
+      }
+    };
+
+    const findRaramuriIndex = (entries, clickedSrc) => {
+      const key = gallerySrcKey(clickedSrc);
+      let i = entries.findIndex((e) => gallerySrcKey(e.src) === key);
+      if (i >= 0) return i;
+      const base = (clickedSrc || "").split("/").pop().toLowerCase();
+      if (!base) return -1;
+      return entries.findIndex((e) => (e.src || "").split("/").pop().toLowerCase() === base);
+    };
+
+    const ensureRaramuriLoaded = async () => {
+      if (raramuriByPrefix) return raramuriByPrefix;
+      const manifestData = await fetchRaramuriManifestData();
+      let dirMap = null;
+      try {
+        dirMap = await scanRaramuriDirectory();
+      } catch {
+        dirMap = null;
+      }
+      const map = new Map();
+      for (const prefix of raramuriPrefixes) {
+        let manifestNames = manifestData?.[prefix];
+        if (!Array.isArray(manifestNames) || !manifestNames.length) {
+          const shortKey = prefix.replace(/_$/, "");
+          manifestNames = manifestData?.[shortKey];
+        }
+        if (!Array.isArray(manifestNames)) manifestNames = [];
+        const fromDir = dirMap?.get(prefix) || [];
+        const merged = mergeRaramuriNamesForPrefix(
+          manifestNames.filter(Boolean),
+          fromDir,
+          prefix
+        );
+        map.set(prefix, raramuriEntriesFromNames(merged));
+      }
+      for (const img of raramuriImages) {
+        const prefix = img.dataset.patternPrefix || "";
+        const list = map.get(prefix) || [];
+        if (!list.length) {
+          const src = img.getAttribute("src");
+          map.set(prefix, src ? [{ src, alt: raramuriAlt }] : []);
+        }
+      }
+      raramuriByPrefix = map;
+      return raramuriByPrefix;
+    };
+
+    const hydrateRaramuriCardImages = () => {
+      raramuriImages.forEach((img) => {
+        const prefix = img.dataset.patternPrefix || "";
+        const list = raramuriByPrefix?.get(prefix);
+        if (list?.[0]?.src) img.src = list[0].src;
+      });
+    };
+
+    const attachRaramuriSrcFallback = (img) => {
+      img.addEventListener(
+        "error",
+        () => {
+          const src = img.getAttribute("src") || "";
+          if (!/\.jpe?g$/i.test(src)) return;
+          const next = src.toLowerCase().endsWith(".jpeg")
+            ? src.replace(/\.jpeg$/i, ".jpg")
+            : src.replace(/\.jpg$/i, ".jpeg");
+          if (next !== src) img.src = next;
+        },
+        { once: true }
+      );
+    };
+
+    const loadRaramuriGalleryFor = async (prefix) => {
+      await ensureRaramuriLoaded();
+      return raramuriByPrefix.get(prefix) || [];
+    };
+
+    muralImages.forEach((img) => {
+      img.addEventListener("click", () => {
+        const currentSrc = img.getAttribute("src");
+        const index = galleryImages.findIndex((e) => e.src === currentSrc);
+        openModal(index);
+      });
+    });
+
+    raramuriImages.forEach((img) => {
+      attachRaramuriSrcFallback(img);
+      img.addEventListener("click", async () => {
+        const prefix = img.dataset.patternPrefix || "";
+        const entries = await loadRaramuriGalleryFor(prefix);
+        if (!entries.length) return;
+        galleryImages = entries;
+        const currentSrc = img.getAttribute("src");
+        let index = findRaramuriIndex(galleryImages, currentSrc);
+        if (index < 0) index = 0;
+        openModal(index);
+      });
+    });
+
+    closeButton.addEventListener("click", closeModal);
+    nextButton.addEventListener("click", nextImage);
+    prevButton.addEventListener("click", prevImage);
+
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeModal();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (modal.classList.contains("hidden")) return;
+      if (event.key === "Escape") closeModal();
+      if (event.key === "ArrowRight") nextImage();
+      if (event.key === "ArrowLeft") prevImage();
+    });
+
+    loadMuralGalleryImages();
+    ensureRaramuriLoaded().then(() => hydrateRaramuriCardImages());
+  })();
+</script>
+<script>
+  (() => {
+    const grid = document.getElementById("instagram-archive-grid");
+    if (!grid) return;
+
+    const localImageFile = (post) => {
+      if (post.image_file) return post.image_file;
+      const n = Number(post.index) || 0;
+      return `${String(n).padStart(2, "0")}_${post.shortcode}.jpg`;
+    };
+
+    const buildCard = (post) => {
+      const cap = (post.caption || "").trim();
+      const card = document.createElement("div");
+      card.className = "break-inside-avoid bg-surface-container-low rounded-lg overflow-hidden group";
+      const img = document.createElement("img");
+      img.className = "w-full h-auto";
+      img.loading = "lazy";
+      const alt = cap.length > 220 ? `${cap.slice(0, 217)}…` : (cap || "Instagram post");
+      img.alt = alt;
+      img.src = `instagram/images/${localImageFile(post)}`;
+      const body = document.createElement("div");
+      body.className = "p-6";
+      const desc = document.createElement("p");
+      desc.className = "text-sm text-on-surface-variant leading-relaxed whitespace-pre-line";
+      desc.textContent = cap || "—";
+      const meta = document.createElement("p");
+      meta.className = "font-label text-[10px] uppercase text-tertiary mt-3";
+      if (post.taken_at_utc) {
+        const d = new Date(post.taken_at_utc);
+        meta.append(
+          document.createTextNode(
+            d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" })
+          )
+        );
+      }
+      if (post.post_url) {
+        if (post.taken_at_utc) meta.append(document.createTextNode(" · "));
+        const a = document.createElement("a");
+        a.href = post.post_url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = "text-secondary hover:underline";
+        a.textContent = "View on Instagram";
+        meta.append(a);
+      }
+      body.append(desc, meta);
+      card.append(img, body);
+      return card;
+    };
+
+    fetch("instagram/posts.json")
+      .then((r) => {
+        if (!r.ok) throw new Error("not ok");
+        return r.json();
+      })
+      .then((posts) => {
+        if (!Array.isArray(posts) || !posts.length) {
+          grid.textContent = "No posts in archive yet.";
+          return;
+        }
+        const sorted = [...posts].sort((a, b) => (a.index || 0) - (b.index || 0));
+        sorted.forEach((post) => grid.appendChild(buildCard(post)));
+      })
+      .catch(() => {
+        grid.textContent = "Could not load the Instagram archive.";
+      });
+  })();
+</script>
+</body></html>
